@@ -1,0 +1,11 @@
+﻿CREATE OR ALTER PROCEDURE dbo.GetRecordById
+    @Id INT
+    AS
+BEGIN
+    SET NOCOUNT ON;
+
+SELECT
+    Name AS Name
+FROM Records
+WHERE Id = @Id
+END
