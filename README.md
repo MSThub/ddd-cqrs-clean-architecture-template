@@ -1,3 +1,16 @@
+# DDD + CQRS Architecture Template
+
+This repository is a **learning project and architecture template** designed to demonstrate a proper **layered structure** in a system based on DDD, CQRS, and Clean Architecture principles.
+
+In this template:
+
+- The focus is purely on the **architecture skeleton and structure**, with no real business logic implemented.
+- The sample entity **Record** is used only as a **placeholder** for demonstrating domain modeling.
+- The codebase is not production-ready and requires **further customization and completion** for real-world usage.
+
+This project is intended purely for **learning, practice, and architectural demonstration purposes**.
+
+--------------------------------
 
 # تمپلیت معماری DDD + CQRS
 
